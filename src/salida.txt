@@ -1,0 +1,4 @@
+1	Bienvenidos al curso
+2	Tarea 1: leer archivo
+3	Tarea 2:   limpiar
+4	Resultado final
